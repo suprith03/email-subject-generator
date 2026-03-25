@@ -1,17 +1,40 @@
-# Email Subject Line Generator
+Email Subject Line Generator
+An AI-inspired web application that generates high-quality email subject lines based on user input context and tone.
+Problem Statement
+Writing effective email subject lines is challenging and time-consuming. Poor subject lines lead to low open rates and reduced engagement.
+This project solves that by generating structured, tone-based subject lines instantly.
+Features
+Generate multiple subject line suggestions
+Tone-based output (Formal, Casual, Marketing, Urgent)
+Instant results (optimized for performance)
+Clean and responsive UI
+Structured and readable outputs (no messy paragraphs)
+Tech Stack
+Backend: Python, Flask
+Frontend: HTML, CSS
+Logic: Rule-based NLP approach (optimized for speed)
+📸 Demo
+Input:
+Context: Marketing Role
+Tone: Formal
+Output:
+Application for Marketing Role Position
+Interest in Marketing Role
+Regarding Marketing Role Opportunity
+Installation & Setup
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/email-subject-generator.git
 
-AI-powered tool to generate email subject lines based on context and tone.
+# Navigate to project folder
+cd email-subject-generator
 
-## Features
-- Multiple subject suggestions
-- Tone-based generation
-- Simple UI
-
-## Tech Stack
-- Python
-- Flask
-- Transformers (GPT-2)
-
-## Run Locally
+# Install dependencies
 pip install -r requirements.txt
+
+# Run the app
 python app.py
+Usage
+Enter the email context
+Select tone
+Click Generate
+Get multiple subject line suggestions instantly
