@@ -1,19 +1,20 @@
 from flask import Flask, render_template, request
-from model import generate_subjects
-from utils import build_prompt
+from utils import generate_subjects
 
 app = Flask(__name__)
 
 @app.route("/", methods=["GET", "POST"])
 def index():
+    print("Route hit!")  
     subjects = []
 
     if request.method == "POST":
         context = request.form.get("context")
         tone = request.form.get("tone")
 
-        prompt = build_prompt(context, tone)
-        subjects = generate_subjects(prompt)
+        print("Input:", context, tone)  
+
+        subjects = generate_subjects(context, tone)
 
     return render_template("index.html", subjects=subjects)
 

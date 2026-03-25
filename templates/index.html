@@ -1,31 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <link rel="stylesheet" href="/static/style.css">
     <title>Email Subject Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
 
-<h1>Email Subject Generator</h1>
+<div class="container">
+    <h1>Email Subject Generator 🚀</h1>
 
-<form method="POST">
-    <input type="text" name="context" placeholder="Enter context" required>
+    <form method="POST" class="form">
+        <input type="text" name="context" placeholder="Enter context (e.g. Marketing Role)" required>
 
-    <select name="tone">
-        <option value="formal">Formal</option>
-        <option value="casual">Casual</option>
-        <option value="marketing">Marketing</option>
-        <option value="urgent">Urgent</option>
-    </select>
+        <select name="tone">
+            <option value="formal">Formal</option>
+            <option value="casual">Casual</option>
+            <option value="urgent">Urgent</option>
+        </select>
 
-    <button type="submit">Generate</button>
-</form>
+        <button type="submit">Generate</button>
+    </form>
 
-<ul>
-    {% for s in subjects %}
-        <li>{{ s }}</li>
-    {% endfor %}
-</ul>
+   <div class="results">
+    {% if subjects %}
+        {% for s in subjects %}
+            <div class="card">{{ s }}</div>
+        {% endfor %}
+    {% else %}
+        <p>No results yet. Try generating!</p>
+    {% endif %}
+</div>
 
 </body>
 </html>
