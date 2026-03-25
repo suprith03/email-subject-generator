@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Subject Generator</title>
+</head>
+<body>
+
+<h1>Email Subject Generator</h1>
+
+<form method="POST">
+    <input type="text" name="context" placeholder="Enter context" required>
+
+    <select name="tone">
+        <option value="formal">Formal</option>
+        <option value="casual">Casual</option>
+        <option value="marketing">Marketing</option>
+        <option value="urgent">Urgent</option>
+    </select>
+
+    <button type="submit">Generate</button>
+</form>
+
+<ul>
+    {% for s in subjects %}
+        <li>{{ s }}</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
